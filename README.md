@@ -28,11 +28,11 @@ Just an awesome collection of talks given by Michelin engineers at various confe
 - **[Michelin E2E from pain to gain](https://www.youtube.com/watch?v=SWPtYOWZtR4&list=PL4RCxklHWZ9v_p0d5gFb5SgJ_d_RSFCtZ&index=10)** - by **Yannick Raffin** & **Aude Malabat** - MongoDB.local 2025 <sub>(FR)</sub>
 - **[Intégration d’un produit du marché dans un écosystème d’entreprise](https://www.youtube.com/watch?v=HOQUe1HHnqE)** - by **Emilie Bisseriex** - Volcamp 2025 <sub>(FR)</sub>
 - **[À l'épreuve de l'échelle - surmonter la dette technique et les défis d'une plateforme DevOps](https://www.youtube.com/watch?v=ocQBYqYHrw8)** - by **Lucas Drago** - Volcamp 2025 <sub>(FR)</sub>
-- **[Driving innovation at Michelin: How we scaled cloud & on-prem infrastructure while cutting costs](https://www.youtube.com/watch?v=l1JNAqAvpPw)** - by by **Gabriel Quennesson** &  **Arnaud Pons** - KubeCon EU 2025 London <sub>(EN)</sub>
+- **[Driving innovation at Michelin: How we scaled cloud & on-prem infrastructure while cutting costs](https://www.youtube.com/watch?v=l1JNAqAvpPw)** - by **Gabriel Quennesson** &  **Arnaud Pons** - KubeCon EU 2025 London <sub>(EN)</sub>
 - **[Stratégie cloud hybride chez Michelin ?](https://www.youtube.com/watch?v=0PsrMd3Dob0)** - by **Guillaume Hospital** & **Thierry Cognon** - Wax 2024 <sub>(FR)</sub>
 - **[Michelin(e), 120 ans, est passée à l'IaC](https://www.youtube.com/watch?v=XZLE1So0hXo)** - by **Adrien Gooris** & **Guillaume Hospital** - Devoxx France 2024 <sub>(FR)</sub>
 - **[Notre GitLab sur internet ? Oui Monsieur le RSSI !](https://www.youtube.com/watch?v=kVkUmwY1R0k)** - by **Lucas Drago** & **Adrien Gooris** - Volcamp 2024 <sub>(FR)</sub>
-- **[De Vanilla à Tanzu - REX sur une migration Kubernetes](https://www.youtube.com/watch?v=r36_cCtPEZQ)** - by **Gabriel Quennesson** - Volcamp 2022 <sub>(FR)<sub>
+- **[De Vanilla à Tanzu - REX sur une migration Kubernetes](https://www.youtube.com/watch?v=r36_cCtPEZQ)** - by **Gabriel Quennesson** - Volcamp 2022 <sub>(FR)</sub>
 
 ## Tech People and Culture 
 
